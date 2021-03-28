@@ -1,3 +1,6 @@
+Heroku link:
+https://wbdv-movie-rating.herokuapp.com/
+
 Describe the API:
  
 GET /movie/popular
