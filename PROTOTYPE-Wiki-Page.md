@@ -40,7 +40,7 @@ Describe the API:
  
 GET /movie/{movie_id}
  
-        	Get movies related to {movie_id}
+Get movies related to {movie_id}
  
 The search criteria: movie id
  
